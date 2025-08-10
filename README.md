@@ -49,7 +49,10 @@ npm start
 
 ```
 mmm2/
-├── server.js          # Main server file
+├── index.js           # Main server file
+├── routes/            # Route definitions
+│   ├── index.js       # Main routes (/, /health)
+│   └── items.js       # Items API routes
 ├── package.json       # Project dependencies and scripts
 ├── config.env         # Environment configuration
 └── README.md          # Project documentation
